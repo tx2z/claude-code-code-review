@@ -51,6 +51,27 @@ your-project/
 echo "review-reports/" >> .gitignore
 ```
 
+## Optional: Optimize for Your Tech Stack
+
+After installation, you can optimize the code reviewer for your specific codebase. This improves review relevance by focusing on patterns and conventions specific to your frameworks.
+
+Run this prompt in Claude Code:
+
+```
+I just installed the code-review command in .claude/. Please:
+
+1. Analyze my codebase to detect my tech stack (frameworks, state management, testing libraries, architecture patterns)
+2. Read the command files in .claude/commands/code-review.md and .claude/review/agents/
+3. Optimize each review agent by:
+   - Removing checks for technologies I don't use
+   - Adding review criteria specific to my frameworks (e.g., React hooks rules, Angular best practices)
+   - Incorporating my project's architecture patterns into the architect agent
+   - Adjusting the product perspective agent based on my UI framework
+4. Keep the agent structure, perspective roles, and output format unchanged
+
+Show me what you'll change before applying.
+```
+
 ## Usage
 
 In Claude Code, run the code review command:
